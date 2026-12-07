@@ -1,0 +1,49 @@
+companyId,companyName,year,revenueCr,patCr,epsRs
+aethervolt-mobility,AetherVolt Mobility Ltd.,FY24,1120.4,68.2,8.4
+aethervolt-mobility,AetherVolt Mobility Ltd.,FY25,1685.0,142.8,16.9
+aethervolt-mobility,AetherVolt Mobility Ltd.,FY26,2340.6,248.5,27.4
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,FY24,790.2,96.4,12.1
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,FY25,1015.8,148.0,18.4
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,FY26,1295.4,214.2,25.8
+kaveri-precision,Kaveri Precision Castings Ltd.,FY24,84.5,8.9,4.8
+kaveri-precision,Kaveri Precision Castings Ltd.,FY25,118.0,14.5,7.7
+kaveri-precision,Kaveri Precision Castings Ltd.,FY26,162.4,23.1,11.9
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,FY24,390.0,12.4,1.8
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,FY25,512.5,31.0,4.1
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,FY26,645.2,51.8,6.4
+suryagrid-renewables,SuryaGrid Renewables Ltd.,FY24,1840.0,148.0,16.2
+suryagrid-renewables,SuryaGrid Renewables Ltd.,FY25,2690.5,268.4,27.8
+suryagrid-renewables,SuryaGrid Renewables Ltd.,FY26,3580.2,412.6,39.5
+vedapay-financial,VedaPay Financial Services Ltd.,FY24,940.5,82.0,7.9
+vedapay-financial,VedaPay Financial Services Ltd.,FY25,1320.0,138.5,12.6
+vedapay-financial,VedaPay Financial Services Ltd.,FY26,1795.4,205.0,17.8
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,FY24,610.0,62.5,9.8
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,FY25,985.0,134.0,19.4
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,FY26,1540.0,242.0,32.6
+narmada-agrotech,Narmada AgroTech Systems Ltd.,FY24,72.4,6.2,4.1
+narmada-agrotech,Narmada AgroTech Systems Ltd.,FY25,96.8,10.1,6.5
+narmada-agrotech,Narmada AgroTech Systems Ltd.,FY26,128.5,15.2,9.4
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,FY24,720.0,64.2,9.2
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,FY25,945.0,108.5,14.8
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,FY26,1210.0,158.0,20.6
+trident-robotics,Trident Robotics & Automation Ltd.,FY24,64.2,7.4,5.2
+trident-robotics,Trident Robotics & Automation Ltd.,FY25,98.5,13.4,9.1
+trident-robotics,Trident Robotics & Automation Ltd.,FY26,146.0,22.8,14.6
+urbannest-homeware,UrbanNest Homeware Ltd.,FY24,410.0,11.2,2.4
+urbannest-homeware,UrbanNest Homeware Ltd.,FY25,452.0,14.5,3.1
+urbannest-homeware,UrbanNest Homeware Ltd.,FY26,486.0,18.9,3.9
+banyantree-fintech,BanyanTree FinTech Ltd.,FY24,510.0,74.0,9.1
+banyantree-fintech,BanyanTree FinTech Ltd.,FY25,740.0,132.0,15.8
+banyantree-fintech,BanyanTree FinTech Ltd.,FY26,1020.0,210.5,23.8
+kinetix-meddevices,Kinetix MedDevices Ltd.,FY24,620.0,78.5,13.8
+kinetix-meddevices,Kinetix MedDevices Ltd.,FY25,810.0,116.0,19.6
+kinetix-meddevices,Kinetix MedDevices Ltd.,FY26,1045.0,162.4,26.4
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,FY24,490.0,46.0,6.4
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,FY25,880.0,108.4,13.8
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,FY26,1410.0,198.0,22.9
+velox-freight,Velox Freight Express Ltd.,FY24,640.0,38.0,8.2
+velox-freight,Velox Freight Express Ltd.,FY25,685.0,39.4,8.4
+velox-freight,Velox Freight Express Ltd.,FY26,710.0,36.8,7.9
+tactile-microsystems,Tactile MicroSystems Ltd.,FY24,46.0,6.4,5.5
+tactile-microsystems,Tactile MicroSystems Ltd.,FY25,74.0,11.8,9.8
+tactile-microsystems,Tactile MicroSystems Ltd.,FY26,112.5,20.2,15.4

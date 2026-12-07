@@ -1,0 +1,90 @@
+companyId,companyName,status,date,gmpRs,issuePriceMax,estListingPrice
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 02,62,432,494
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 03,70,432,502
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 04,78,432,510
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 05,85,432,517
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 06,92,432,524
+aethervolt-mobility,AetherVolt Mobility Ltd.,Open,Dec 07,98,432,530
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 02,80,590,670
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 03,88,590,678
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 04,94,590,684
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 05,102,590,692
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 06,110,590,700
+pranabio-therapeutics,PranaBio Therapeutics Ltd.,Open,Dec 07,115,590,705
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 02,30,150,180
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 03,34,150,184
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 04,38,150,188
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 05,44,150,194
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 06,48,150,198
+kaveri-precision,Kaveri Precision Castings Ltd.,Open,Dec 07,52,150,202
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 02,12,300,312
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 03,8,300,308
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 04,4,300,304
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 05,0,300,300
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 06,-5,300,295
+nimbuzz-cloudgrid,Nimbuzz CloudGrid Ltd.,Open,Dec 07,-8,300,292
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 02,120,675,795
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 03,132,675,807
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 04,140,675,815
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 05,148,675,823
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 06,158,675,833
+suryagrid-renewables,SuryaGrid Renewables Ltd.,Upcoming,Dec 07,165,675,840
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 02,28,335,363
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 03,30,335,365
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 04,35,335,370
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 05,36,335,371
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 06,40,335,375
+vedapay-financial,VedaPay Financial Services Ltd.,Upcoming,Dec 07,42,335,377
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 02,180,760,940
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 03,195,760,955
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 04,210,760,970
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 05,220,760,980
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 06,232,760,992
+indusfab-semiconductors,IndusFab Semiconductors Ltd.,Upcoming,Dec 07,240,760,1000
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 02,10,114,124
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 03,12,114,126
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 04,14,114,128
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 05,15,114,129
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 06,16,114,130
+narmada-agrotech,Narmada AgroTech Systems Ltd.,Upcoming,Dec 07,18,114,132
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 01,48,385,433
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 02,56,385,441
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 03,68,385,453
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 04,76,385,461
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 05,80,385,465
+zenthos-logistics,Zenthos Logistics & ColdChain Ltd.,Closed,Dec 07,84,385,469
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 01,55,195,250
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 02,64,195,259
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 03,72,195,267
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 04,80,195,275
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 05,88,195,283
+trident-robotics,Trident Robotics & Automation Ltd.,Closed,Dec 07,95,195,290
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Nov 29,4,260,264
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Dec 01,-2,260,258
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Dec 03,-6,260,254
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Dec 04,-10,260,250
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Dec 06,-12,260,248
+urbannest-homeware,UrbanNest Homeware Ltd.,Closed,Dec 07,-14,260,246
+banyantree-fintech,BanyanTree FinTech Ltd.,Listed,Nov 25,95,450,545
+banyantree-fintech,BanyanTree FinTech Ltd.,Listed,Nov 27,115,450,565
+banyantree-fintech,BanyanTree FinTech Ltd.,Listed,Nov 29,128,450,578
+banyantree-fintech,BanyanTree FinTech Ltd.,Listed,Dec 01,136,450,586
+banyantree-fintech,BanyanTree FinTech Ltd.,Listed,Dec 02,145,450,595
+kinetix-meddevices,Kinetix MedDevices Ltd.,Listed,Nov 20,88,620,708
+kinetix-meddevices,Kinetix MedDevices Ltd.,Listed,Nov 22,104,620,724
+kinetix-meddevices,Kinetix MedDevices Ltd.,Listed,Nov 24,118,620,738
+kinetix-meddevices,Kinetix MedDevices Ltd.,Listed,Nov 26,124,620,744
+kinetix-meddevices,Kinetix MedDevices Ltd.,Listed,Nov 27,130,620,750
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,Listed,Nov 16,85,340,425
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,Listed,Nov 18,102,340,442
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,Listed,Nov 20,112,340,452
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,Listed,Nov 22,122,340,462
+sahyadri-hydrogen,Sahyadri Green Hydrogen Ltd.,Listed,Nov 23,128,340,468
+velox-freight,Velox Freight Express Ltd.,Listed,Nov 12,5,290,295
+velox-freight,Velox Freight Express Ltd.,Listed,Nov 14,-2,290,288
+velox-freight,Velox Freight Express Ltd.,Listed,Nov 16,-6,290,284
+velox-freight,Velox Freight Express Ltd.,Listed,Nov 18,-12,290,278
+tactile-microsystems,Tactile MicroSystems Ltd.,Listed,Nov 19,48,135,183
+tactile-microsystems,Tactile MicroSystems Ltd.,Listed,Nov 21,62,135,197
+tactile-microsystems,Tactile MicroSystems Ltd.,Listed,Nov 23,74,135,209
+tactile-microsystems,Tactile MicroSystems Ltd.,Listed,Nov 25,82,135,217

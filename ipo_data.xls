@@ -1,0 +1,879 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+  xmlns:x="urn:schemas-microsoft-com:office:excel"
+  xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+  <Styles>
+    <Style ss:ID="Header">
+      <Font ss:Bold="1" ss:Color="#FFFFFF"/>
+      <Interior ss:Color="#1E293B" ss:Pattern="Solid"/>
+    </Style>
+  </Styles>
+
+  <Worksheet ss:Name="IPOs">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">id</Data></Cell>
+        <Cell><Data ss:Type="String">name</Data></Cell>
+        <Cell><Data ss:Type="String">shortName</Data></Cell>
+        <Cell><Data ss:Type="String">ticker</Data></Cell>
+        <Cell><Data ss:Type="String">sector</Data></Cell>
+        <Cell><Data ss:Type="String">segment</Data></Cell>
+        <Cell><Data ss:Type="String">exchange</Data></Cell>
+        <Cell><Data ss:Type="String">status</Data></Cell>
+        <Cell><Data ss:Type="String">openDate</Data></Cell>
+        <Cell><Data ss:Type="String">closeDate</Data></Cell>
+        <Cell><Data ss:Type="String">allotmentDate</Data></Cell>
+        <Cell><Data ss:Type="String">refundDate</Data></Cell>
+        <Cell><Data ss:Type="String">creditDate</Data></Cell>
+        <Cell><Data ss:Type="String">listingDate</Data></Cell>
+        <Cell><Data ss:Type="String">priceMin</Data></Cell>
+        <Cell><Data ss:Type="String">priceMax</Data></Cell>
+        <Cell><Data ss:Type="String">faceValue</Data></Cell>
+        <Cell><Data ss:Type="String">lotSize</Data></Cell>
+        <Cell><Data ss:Type="String">issueSizeCr</Data></Cell>
+        <Cell><Data ss:Type="String">freshIssueCr</Data></Cell>
+        <Cell><Data ss:Type="String">ofsCr</Data></Cell>
+        <Cell><Data ss:Type="String">gmp</Data></Cell>
+        <Cell><Data ss:Type="String">gmpUpdated</Data></Cell>
+        <Cell><Data ss:Type="String">estListingPrice</Data></Cell>
+        <Cell><Data ss:Type="String">estListingPct</Data></Cell>
+        <Cell><Data ss:Type="String">subQIB</Data></Cell>
+        <Cell><Data ss:Type="String">subNII</Data></Cell>
+        <Cell><Data ss:Type="String">subRetail</Data></Cell>
+        <Cell><Data ss:Type="String">subTotal</Data></Cell>
+        <Cell><Data ss:Type="String">listingPrice</Data></Cell>
+        <Cell><Data ss:Type="String">cmp</Data></Cell>
+        <Cell><Data ss:Type="String">listingGainRs</Data></Cell>
+        <Cell><Data ss:Type="String">listingGainPct</Data></Cell>
+        <Cell><Data ss:Type="String">peRatio</Data></Cell>
+        <Cell><Data ss:Type="String">rating</Data></Cell>
+        <Cell><Data ss:Type="String">registrar</Data></Cell>
+        <Cell><Data ss:Type="String">leadManagers</Data></Cell>
+        <Cell><Data ss:Type="String">overview</Data></Cell>
+        <Cell><Data ss:Type="String">objects</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell>
+        <Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">AetherVolt</Data></Cell>
+        <Cell><Data ss:Type="String">AETHERVOLT</Data></Cell>
+        <Cell><Data ss:Type="String">EV &amp; Mobility</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Open</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-05</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-09</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-10</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-11</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-11</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-14</Data></Cell>
+        <Cell><Data ss:Type="Number">410</Data></Cell>
+        <Cell><Data ss:Type="Number">432</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">34</Data></Cell>
+        <Cell><Data ss:Type="Number">1850</Data></Cell>
+        <Cell><Data ss:Type="Number">1350</Data></Cell>
+        <Cell><Data ss:Type="Number">500</Data></Cell>
+        <Cell><Data ss:Type="Number">98</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:45 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">530</Data></Cell>
+        <Cell><Data ss:Type="Number">22.69</Data></Cell>
+        <Cell><Data ss:Type="Number">24.6</Data></Cell>
+        <Cell><Data ss:Type="Number">21.35</Data></Cell>
+        <Cell><Data ss:Type="Number">11.42</Data></Cell>
+        <Cell><Data ss:Type="Number">18.42</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">15.8</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Link Intime Services</Data></Cell>
+        <Cell><Data ss:Type="String">Axis Capital; Kotak Securities</Data></Cell>
+        <Cell><Data ss:Type="String">Manufactures liquid-cooled LFP battery packs and traction motors for electric two-wheelers and commercial fleets across India.</Data></Cell>
+        <Cell><Data ss:Type="String">Capex for 4.5 GWh battery pack assembly line in Hosur; Thermal R&amp;D lab and debt repayment; General corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell>
+        <Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">PranaBio</Data></Cell>
+        <Cell><Data ss:Type="String">PRANABIO</Data></Cell>
+        <Cell><Data ss:Type="String">Pharma &amp; Healthcare</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Open</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-06</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-10</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-11</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-14</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-14</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-16</Data></Cell>
+        <Cell><Data ss:Type="Number">560</Data></Cell>
+        <Cell><Data ss:Type="Number">590</Data></Cell>
+        <Cell><Data ss:Type="Number">5</Data></Cell>
+        <Cell><Data ss:Type="Number">25</Data></Cell>
+        <Cell><Data ss:Type="Number">1120</Data></Cell>
+        <Cell><Data ss:Type="Number">740</Data></Cell>
+        <Cell><Data ss:Type="Number">380</Data></Cell>
+        <Cell><Data ss:Type="Number">115</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:30 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">705</Data></Cell>
+        <Cell><Data ss:Type="Number">19.49</Data></Cell>
+        <Cell><Data ss:Type="Number">8.4</Data></Cell>
+        <Cell><Data ss:Type="Number">7.95</Data></Cell>
+        <Cell><Data ss:Type="Number">4.82</Data></Cell>
+        <Cell><Data ss:Type="Number">6.85</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">22.9</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">ICICI Securities; SBI Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Biologics and biosimilar manufacturer operating monoclonal antibody facilities in Hyderabad serving domestic and export markets.</Data></Cell>
+        <Cell><Data ss:Type="String">Commissioning new bioreactor block for oncology biosimilars; Phase-III clinical trial funding; General corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">kaveri-precision</Data></Cell>
+        <Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Kaveri Castings</Data></Cell>
+        <Cell><Data ss:Type="String">KAVERIPREC</Data></Cell>
+        <Cell><Data ss:Type="String">Aerospace &amp; Defence</Data></Cell>
+        <Cell><Data ss:Type="String">SME</Data></Cell>
+        <Cell><Data ss:Type="String">NSE Emerge</Data></Cell>
+        <Cell><Data ss:Type="String">Open</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-04</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-08</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-09</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-10</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-10</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-11</Data></Cell>
+        <Cell><Data ss:Type="Number">142</Data></Cell>
+        <Cell><Data ss:Type="Number">150</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">1000</Data></Cell>
+        <Cell><Data ss:Type="Number">68.4</Data></Cell>
+        <Cell><Data ss:Type="Number">68.4</Data></Cell>
+        <Cell><Data ss:Type="Number">0</Data></Cell>
+        <Cell><Data ss:Type="Number">52</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:50 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">202</Data></Cell>
+        <Cell><Data ss:Type="Number">34.67</Data></Cell>
+        <Cell><Data ss:Type="Number">28.1</Data></Cell>
+        <Cell><Data ss:Type="Number">62.45</Data></Cell>
+        <Cell><Data ss:Type="Number">46.8</Data></Cell>
+        <Cell><Data ss:Type="Number">44.1</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">12.6</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Bigshare Services</Data></Cell>
+        <Cell><Data ss:Type="String">Hem Securities</Data></Cell>
+        <Cell><Data ss:Type="String">Produces vacuum investment castings and 5-axis CNC machined alloy parts for aerospace actuators and defence turbines.</Data></Cell>
+        <Cell><Data ss:Type="String">Purchase of 5-axis CNC machines and vacuum furnace; Working capital for defence order backlog</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell>
+        <Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Nimbuzz Cloud</Data></Cell>
+        <Cell><Data ss:Type="String">NIMBUZZCLD</Data></Cell>
+        <Cell><Data ss:Type="String">SaaS &amp; Cloud</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Open</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-07</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-11</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-14</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-15</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-15</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-17</Data></Cell>
+        <Cell><Data ss:Type="Number">285</Data></Cell>
+        <Cell><Data ss:Type="Number">300</Data></Cell>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+        <Cell><Data ss:Type="Number">50</Data></Cell>
+        <Cell><Data ss:Type="Number">940</Data></Cell>
+        <Cell><Data ss:Type="Number">340</Data></Cell>
+        <Cell><Data ss:Type="Number">600</Data></Cell>
+        <Cell><Data ss:Type="Number">-8</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:15 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">292</Data></Cell>
+        <Cell><Data ss:Type="Number">-2.67</Data></Cell>
+        <Cell><Data ss:Type="Number">1.45</Data></Cell>
+        <Cell><Data ss:Type="Number">1.92</Data></Cell>
+        <Cell><Data ss:Type="Number">2.84</Data></Cell>
+        <Cell><Data ss:Type="Number">2.15</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">46.9</Data></Cell>
+        <Cell><Data ss:Type="String">Neutral</Data></Cell>
+        <Cell><Data ss:Type="String">Link Intime Services</Data></Cell>
+        <Cell><Data ss:Type="String">IIFL Capital; JM Financial</Data></Cell>
+        <Cell><Data ss:Type="String">Provides edge-compute orchestration, observability, and cloud cost-governance tools to enterprise BFSI and telecom teams.</Data></Cell>
+        <Cell><Data ss:Type="String">Expanding edge PoPs in Mumbai and Chennai; Cloud security acquisitions &amp; general corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell>
+        <Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">SuryaGrid</Data></Cell>
+        <Cell><Data ss:Type="String">SURYAGRID</Data></Cell>
+        <Cell><Data ss:Type="String">Renewable Energy</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Upcoming</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-12</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-16</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-17</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-21</Data></Cell>
+        <Cell><Data ss:Type="Number">640</Data></Cell>
+        <Cell><Data ss:Type="Number">675</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">22</Data></Cell>
+        <Cell><Data ss:Type="Number">2400</Data></Cell>
+        <Cell><Data ss:Type="Number">1900</Data></Cell>
+        <Cell><Data ss:Type="Number">500</Data></Cell>
+        <Cell><Data ss:Type="Number">165</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:40 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">840</Data></Cell>
+        <Cell><Data ss:Type="Number">24.44</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">17.1</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">Kotak Securities; Axis Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Manufactures TOPCon solar modules, hybrid string inverters, and utility storage containers in Gujarat.</Data></Cell>
+        <Cell><Data ss:Type="String">Setting up 4 GW solar cell line in Mundra SEZ; Working capital and general corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">vedapay-financial</Data></Cell>
+        <Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">VedaPay</Data></Cell>
+        <Cell><Data ss:Type="String">VEDAPAY</Data></Cell>
+        <Cell><Data ss:Type="String">Fintech</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Upcoming</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-15</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-22</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-22</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-24</Data></Cell>
+        <Cell><Data ss:Type="Number">318</Data></Cell>
+        <Cell><Data ss:Type="Number">335</Data></Cell>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+        <Cell><Data ss:Type="Number">44</Data></Cell>
+        <Cell><Data ss:Type="Number">1580</Data></Cell>
+        <Cell><Data ss:Type="Number">980</Data></Cell>
+        <Cell><Data ss:Type="Number">600</Data></Cell>
+        <Cell><Data ss:Type="Number">42</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 1:55 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">377</Data></Cell>
+        <Cell><Data ss:Type="Number">12.54</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">18.8</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Link Intime Services</Data></Cell>
+        <Cell><Data ss:Type="String">HDFC Bank; ICICI Securities</Data></Cell>
+        <Cell><Data ss:Type="String">Operates a merchant POS and soundbox payments network across Tier-2/3 cities along with short-term MSME credit.</Data></Cell>
+        <Cell><Data ss:Type="String">Capital infusion into NBFC subsidiary for merchant lending; Rollout of next-gen 5G UPI/NFC smart POS terminals</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell>
+        <Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">IndusFab</Data></Cell>
+        <Cell><Data ss:Type="String">INDUSFAB</Data></Cell>
+        <Cell><Data ss:Type="String">Semiconductors</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Upcoming</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-22</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-23</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-24</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-24</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-28</Data></Cell>
+        <Cell><Data ss:Type="Number">720</Data></Cell>
+        <Cell><Data ss:Type="Number">760</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">19</Data></Cell>
+        <Cell><Data ss:Type="Number">3250</Data></Cell>
+        <Cell><Data ss:Type="Number">2800</Data></Cell>
+        <Cell><Data ss:Type="Number">450</Data></Cell>
+        <Cell><Data ss:Type="Number">240</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:55 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">1000</Data></Cell>
+        <Cell><Data ss:Type="Number">31.58</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">23.3</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">Kotak Securities; Motilal Oswal</Data></Cell>
+        <Cell><Data ss:Type="String">Outsourced semiconductor assembly &amp; test (OSAT) and power-module packaging specialist serving auto and telecom clients.</Data></Cell>
+        <Cell><Data ss:Type="String">Phase-II cleanroom expansion in Dholera; Procurement of automated wire-bonders and wafer dicing lines</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">narmada-agrotech</Data></Cell>
+        <Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Narmada Agro</Data></Cell>
+        <Cell><Data ss:Type="String">NARMADAAGR</Data></Cell>
+        <Cell><Data ss:Type="String">AgriTech</Data></Cell>
+        <Cell><Data ss:Type="String">SME</Data></Cell>
+        <Cell><Data ss:Type="String">BSE SME</Data></Cell>
+        <Cell><Data ss:Type="String">Upcoming</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-14</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-17</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-23</Data></Cell>
+        <Cell><Data ss:Type="Number">108</Data></Cell>
+        <Cell><Data ss:Type="Number">114</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">1200</Data></Cell>
+        <Cell><Data ss:Type="Number">54.2</Data></Cell>
+        <Cell><Data ss:Type="Number">54.2</Data></Cell>
+        <Cell><Data ss:Type="Number">0</Data></Cell>
+        <Cell><Data ss:Type="Number">18</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 1:40 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">132</Data></Cell>
+        <Cell><Data ss:Type="Number">15.79</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">12.1</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Skyline Financial</Data></Cell>
+        <Cell><Data ss:Type="String">Shreni Shares</Data></Cell>
+        <Cell><Data ss:Type="String">Manufactures IoT-enabled micro-drip irrigation valves, soil moisture sensors, and precision piping.</Data></Cell>
+        <Cell><Data ss:Type="String">Extrusion line expansion at Indore plant; Working capital for state irrigation projects</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">zenthos-logistics</Data></Cell>
+        <Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Zenthos ColdChain</Data></Cell>
+        <Cell><Data ss:Type="String">ZENTHOSLOG</Data></Cell>
+        <Cell><Data ss:Type="String">Logistics</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Closed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-01</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-04</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-07</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-08</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-08</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-09</Data></Cell>
+        <Cell><Data ss:Type="Number">365</Data></Cell>
+        <Cell><Data ss:Type="Number">385</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">38</Data></Cell>
+        <Cell><Data ss:Type="Number">1320</Data></Cell>
+        <Cell><Data ss:Type="Number">920</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">84</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:35 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">469</Data></Cell>
+        <Cell><Data ss:Type="Number">21.82</Data></Cell>
+        <Cell><Data ss:Type="Number">64.2</Data></Cell>
+        <Cell><Data ss:Type="Number">41.85</Data></Cell>
+        <Cell><Data ss:Type="Number">18.9</Data></Cell>
+        <Cell><Data ss:Type="Number">36.74</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">18.7</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">ICICI Securities; Axis Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Operates 28 automated cold-chain warehouses and 1,100 GPS-tracked reefer trucks for QSR, pharma, and perishable retail.</Data></Cell>
+        <Cell><Data ss:Type="String">4 new automated cold hubs in NCR, Bengaluru, Kolkata, and Surat; Last-mile EV reefer fleet</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">trident-robotics</Data></Cell>
+        <Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Trident Robotics</Data></Cell>
+        <Cell><Data ss:Type="String">TRIDENTROB</Data></Cell>
+        <Cell><Data ss:Type="String">Industrial Automation</Data></Cell>
+        <Cell><Data ss:Type="String">SME</Data></Cell>
+        <Cell><Data ss:Type="String">NSE Emerge</Data></Cell>
+        <Cell><Data ss:Type="String">Closed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-02</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-05</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-08</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-09</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-09</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-10</Data></Cell>
+        <Cell><Data ss:Type="Number">185</Data></Cell>
+        <Cell><Data ss:Type="Number">195</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">600</Data></Cell>
+        <Cell><Data ss:Type="Number">82.5</Data></Cell>
+        <Cell><Data ss:Type="Number">82.5</Data></Cell>
+        <Cell><Data ss:Type="Number">0</Data></Cell>
+        <Cell><Data ss:Type="Number">95</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:52 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">290</Data></Cell>
+        <Cell><Data ss:Type="Number">48.72</Data></Cell>
+        <Cell><Data ss:Type="Number">58.9</Data></Cell>
+        <Cell><Data ss:Type="Number">142.3</Data></Cell>
+        <Cell><Data ss:Type="Number">86.4</Data></Cell>
+        <Cell><Data ss:Type="Number">92.6</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">13.4</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Maashitla Securities</Data></Cell>
+        <Cell><Data ss:Type="String">GYR Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Builds collaborative welding robots, vision-AI inspection cells, and AGVs for automotive and electronics plants.</Data></Cell>
+        <Cell><Data ss:Type="String">New assembly and vision-AI testing lab in Pune; Working capital for export automation orders</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">urbannest-homeware</Data></Cell>
+        <Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">UrbanNest</Data></Cell>
+        <Cell><Data ss:Type="String">URBANNEST</Data></Cell>
+        <Cell><Data ss:Type="String">Consumer Durables</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Closed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-27</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-01</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-03</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-04</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-04</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-08</Data></Cell>
+        <Cell><Data ss:Type="Number">248</Data></Cell>
+        <Cell><Data ss:Type="Number">260</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">57</Data></Cell>
+        <Cell><Data ss:Type="Number">640</Data></Cell>
+        <Cell><Data ss:Type="Number">240</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">-14</Data></Cell>
+        <Cell><Data ss:Type="String">07 Dec, 2:10 PM</Data></Cell>
+        <Cell><Data ss:Type="Number">246</Data></Cell>
+        <Cell><Data ss:Type="Number">-5.38</Data></Cell>
+        <Cell><Data ss:Type="Number">2.1</Data></Cell>
+        <Cell><Data ss:Type="Number">2.85</Data></Cell>
+        <Cell><Data ss:Type="Number">4.12</Data></Cell>
+        <Cell><Data ss:Type="Number">3.12</Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="String"></Data></Cell>
+        <Cell><Data ss:Type="Number">66.7</Data></Cell>
+        <Cell><Data ss:Type="String">Avoid</Data></Cell>
+        <Cell><Data ss:Type="String">Bigshare Services</Data></Cell>
+        <Cell><Data ss:Type="String">Elara Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Retails flat-pack engineered wood furniture and modular kitchen organizers across 36 experience centers.</Data></Cell>
+        <Cell><Data ss:Type="String">Debt repayment and 12 new Tier-2 retail stores; General corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">banyantree-fintech</Data></Cell>
+        <Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">BanyanTree FinTech</Data></Cell>
+        <Cell><Data ss:Type="String">BANYANFIN</Data></Cell>
+        <Cell><Data ss:Type="String">Fintech</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Listed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-24</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-27</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-30</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-01</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-01</Data></Cell>
+        <Cell><Data ss:Type="String">2026-12-03</Data></Cell>
+        <Cell><Data ss:Type="Number">428</Data></Cell>
+        <Cell><Data ss:Type="Number">450</Data></Cell>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+        <Cell><Data ss:Type="Number">33</Data></Cell>
+        <Cell><Data ss:Type="Number">1450</Data></Cell>
+        <Cell><Data ss:Type="Number">1050</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">145</Data></Cell>
+        <Cell><Data ss:Type="String">03 Dec (Pre-list)</Data></Cell>
+        <Cell><Data ss:Type="Number">595</Data></Cell>
+        <Cell><Data ss:Type="Number">32.22</Data></Cell>
+        <Cell><Data ss:Type="Number">112.4</Data></Cell>
+        <Cell><Data ss:Type="Number">68.9</Data></Cell>
+        <Cell><Data ss:Type="Number">26.5</Data></Cell>
+        <Cell><Data ss:Type="Number">58.4</Data></Cell>
+        <Cell><Data ss:Type="Number">612</Data></Cell>
+        <Cell><Data ss:Type="Number">638</Data></Cell>
+        <Cell><Data ss:Type="Number">162</Data></Cell>
+        <Cell><Data ss:Type="Number">36</Data></Cell>
+        <Cell><Data ss:Type="Number">18.9</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">Kotak Securities; JM Financial</Data></Cell>
+        <Cell><Data ss:Type="String">Provides treasury APIs, automated GST reconciliation, and escrow rails for mid-market corporates and neobanks.</Data></Cell>
+        <Cell><Data ss:Type="String">Core banking switch redundancy &amp; AI fraud scoring; UAE and Singapore corridor expansion</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell>
+        <Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Kinetix Med</Data></Cell>
+        <Cell><Data ss:Type="String">KINETIXMED</Data></Cell>
+        <Cell><Data ss:Type="String">Pharma &amp; Healthcare</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Listed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-19</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-22</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-25</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-26</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-26</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-28</Data></Cell>
+        <Cell><Data ss:Type="Number">590</Data></Cell>
+        <Cell><Data ss:Type="Number">620</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">24</Data></Cell>
+        <Cell><Data ss:Type="Number">1080</Data></Cell>
+        <Cell><Data ss:Type="Number">680</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">130</Data></Cell>
+        <Cell><Data ss:Type="String">28 Nov (Pre-list)</Data></Cell>
+        <Cell><Data ss:Type="Number">750</Data></Cell>
+        <Cell><Data ss:Type="Number">20.97</Data></Cell>
+        <Cell><Data ss:Type="Number">46.8</Data></Cell>
+        <Cell><Data ss:Type="Number">31.2</Data></Cell>
+        <Cell><Data ss:Type="Number">16.4</Data></Cell>
+        <Cell><Data ss:Type="Number">29.15</Data></Cell>
+        <Cell><Data ss:Type="Number">765</Data></Cell>
+        <Cell><Data ss:Type="Number">742</Data></Cell>
+        <Cell><Data ss:Type="Number">145</Data></Cell>
+        <Cell><Data ss:Type="Number">23.39</Data></Cell>
+        <Cell><Data ss:Type="Number">23.5</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Link Intime Services</Data></Cell>
+        <Cell><Data ss:Type="String">ICICI Securities; Jefferies India</Data></Cell>
+        <Cell><Data ss:Type="String">Engineers surgical staplers, orthopedic implants, and point-of-care diagnostic analyzers for hospitals.</Data></Cell>
+        <Cell><Data ss:Type="String">Cleanroom expansion in Bengaluru; Regulatory filings in EU &amp; US</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell>
+        <Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Sahyadri H2</Data></Cell>
+        <Cell><Data ss:Type="String">SAHYADRIH2</Data></Cell>
+        <Cell><Data ss:Type="String">Renewable Energy</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Listed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-15</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-20</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-24</Data></Cell>
+        <Cell><Data ss:Type="Number">322</Data></Cell>
+        <Cell><Data ss:Type="Number">340</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">44</Data></Cell>
+        <Cell><Data ss:Type="Number">1920</Data></Cell>
+        <Cell><Data ss:Type="Number">1520</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">128</Data></Cell>
+        <Cell><Data ss:Type="String">24 Nov (Pre-list)</Data></Cell>
+        <Cell><Data ss:Type="Number">468</Data></Cell>
+        <Cell><Data ss:Type="Number">37.65</Data></Cell>
+        <Cell><Data ss:Type="Number">128.5</Data></Cell>
+        <Cell><Data ss:Type="Number">84.2</Data></Cell>
+        <Cell><Data ss:Type="Number">31.1</Data></Cell>
+        <Cell><Data ss:Type="Number">71.8</Data></Cell>
+        <Cell><Data ss:Type="Number">482</Data></Cell>
+        <Cell><Data ss:Type="Number">515</Data></Cell>
+        <Cell><Data ss:Type="Number">142</Data></Cell>
+        <Cell><Data ss:Type="Number">41.76</Data></Cell>
+        <Cell><Data ss:Type="Number">14.8</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">KFin Registry</Data></Cell>
+        <Cell><Data ss:Type="String">SBI Capital; Axis Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Manufactures alkaline and PEM electrolyzer stacks for green ammonia and industrial decarbonization.</Data></Cell>
+        <Cell><Data ss:Type="String">2 GW electrolyzer stack factory in Nashik; Catalyst localization R&amp;D</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">velox-freight</Data></Cell>
+        <Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Velox Freight</Data></Cell>
+        <Cell><Data ss:Type="String">VELOXFRT</Data></Cell>
+        <Cell><Data ss:Type="String">Logistics</Data></Cell>
+        <Cell><Data ss:Type="String">Mainboard</Data></Cell>
+        <Cell><Data ss:Type="String">NSE / BSE</Data></Cell>
+        <Cell><Data ss:Type="String">Listed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-11</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-14</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-17</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-19</Data></Cell>
+        <Cell><Data ss:Type="Number">275</Data></Cell>
+        <Cell><Data ss:Type="Number">290</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">51</Data></Cell>
+        <Cell><Data ss:Type="Number">760</Data></Cell>
+        <Cell><Data ss:Type="Number">360</Data></Cell>
+        <Cell><Data ss:Type="Number">400</Data></Cell>
+        <Cell><Data ss:Type="Number">-12</Data></Cell>
+        <Cell><Data ss:Type="String">19 Nov (Pre-list)</Data></Cell>
+        <Cell><Data ss:Type="Number">278</Data></Cell>
+        <Cell><Data ss:Type="Number">-4.14</Data></Cell>
+        <Cell><Data ss:Type="Number">1.32</Data></Cell>
+        <Cell><Data ss:Type="Number">1.65</Data></Cell>
+        <Cell><Data ss:Type="Number">2.48</Data></Cell>
+        <Cell><Data ss:Type="Number">1.84</Data></Cell>
+        <Cell><Data ss:Type="Number">268</Data></Cell>
+        <Cell><Data ss:Type="Number">254</Data></Cell>
+        <Cell><Data ss:Type="Number">-22</Data></Cell>
+        <Cell><Data ss:Type="Number">-7.59</Data></Cell>
+        <Cell><Data ss:Type="Number">36.7</Data></Cell>
+        <Cell><Data ss:Type="String">Avoid</Data></Cell>
+        <Cell><Data ss:Type="String">Bigshare Services</Data></Cell>
+        <Cell><Data ss:Type="String">IIFL Capital; Motilal Oswal</Data></Cell>
+        <Cell><Data ss:Type="String">Operates coastal container feeder vessels and inland rail rakes linking western ports to northern ICDs.</Data></Cell>
+        <Cell><Data ss:Type="String">Refurbishment of 2 coastal vessels and debt reduction; General corporate purposes</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">tactile-microsystems</Data></Cell>
+        <Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell>
+        <Cell><Data ss:Type="String">Tactile Micro</Data></Cell>
+        <Cell><Data ss:Type="String">TACTILEMIC</Data></Cell>
+        <Cell><Data ss:Type="String">Aerospace &amp; Defence</Data></Cell>
+        <Cell><Data ss:Type="String">SME</Data></Cell>
+        <Cell><Data ss:Type="String">NSE Emerge</Data></Cell>
+        <Cell><Data ss:Type="String">Listed</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-18</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-21</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-24</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-25</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-25</Data></Cell>
+        <Cell><Data ss:Type="String">2026-11-26</Data></Cell>
+        <Cell><Data ss:Type="Number">128</Data></Cell>
+        <Cell><Data ss:Type="Number">135</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell><Data ss:Type="Number">1000</Data></Cell>
+        <Cell><Data ss:Type="Number">48.6</Data></Cell>
+        <Cell><Data ss:Type="Number">48.6</Data></Cell>
+        <Cell><Data ss:Type="Number">0</Data></Cell>
+        <Cell><Data ss:Type="Number">82</Data></Cell>
+        <Cell><Data ss:Type="String">26 Nov (Pre-list)</Data></Cell>
+        <Cell><Data ss:Type="Number">217</Data></Cell>
+        <Cell><Data ss:Type="Number">60.74</Data></Cell>
+        <Cell><Data ss:Type="Number">88.4</Data></Cell>
+        <Cell><Data ss:Type="Number">196.5</Data></Cell>
+        <Cell><Data ss:Type="Number">128.9</Data></Cell>
+        <Cell><Data ss:Type="Number">134.2</Data></Cell>
+        <Cell><Data ss:Type="Number">224</Data></Cell>
+        <Cell><Data ss:Type="Number">249</Data></Cell>
+        <Cell><Data ss:Type="Number">89</Data></Cell>
+        <Cell><Data ss:Type="Number">65.93</Data></Cell>
+        <Cell><Data ss:Type="Number">8.8</Data></Cell>
+        <Cell><Data ss:Type="String">Subscribe</Data></Cell>
+        <Cell><Data ss:Type="String">Skyline Financial</Data></Cell>
+        <Cell><Data ss:Type="String">Beeline Capital</Data></Cell>
+        <Cell><Data ss:Type="String">Designs ruggedized field computers, radar signal cards, and RF modules for defence PSUs and UAV integrators.</Data></Cell>
+        <Cell><Data ss:Type="String">Environmental &amp; EMI/EMC testing chamber; Working capital for defence PSU orders</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+  <Worksheet ss:Name="GMP_History">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">companyId</Data></Cell>
+        <Cell><Data ss:Type="String">companyName</Data></Cell>
+        <Cell><Data ss:Type="String">status</Data></Cell>
+        <Cell><Data ss:Type="String">date</Data></Cell>
+        <Cell><Data ss:Type="String">gmpRs</Data></Cell>
+        <Cell><Data ss:Type="String">issuePriceMax</Data></Cell>
+        <Cell><Data ss:Type="String">estListingPrice</Data></Cell>
+      </Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">62</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">494</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">70</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">502</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">78</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">510</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">85</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">517</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">92</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">524</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">98</Data></Cell><Cell><Data ss:Type="Number">432</Data></Cell><Cell><Data ss:Type="Number">530</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">80</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">670</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">88</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">678</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">94</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">684</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">102</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">692</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">110</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">700</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">115</Data></Cell><Cell><Data ss:Type="Number">590</Data></Cell><Cell><Data ss:Type="Number">705</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">30</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">180</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">34</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">184</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">38</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">188</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">44</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">194</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">48</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">198</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">52</Data></Cell><Cell><Data ss:Type="Number">150</Data></Cell><Cell><Data ss:Type="Number">202</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">12</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">312</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">8</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">308</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">4</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">304</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">0</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">-5</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">295</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">Open</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">-8</Data></Cell><Cell><Data ss:Type="Number">300</Data></Cell><Cell><Data ss:Type="Number">292</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">120</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">795</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">132</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">807</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">140</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">815</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">148</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">823</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">158</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">833</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">165</Data></Cell><Cell><Data ss:Type="Number">675</Data></Cell><Cell><Data ss:Type="Number">840</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">28</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">363</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">30</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">365</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">35</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">370</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">36</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">371</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">40</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">375</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">42</Data></Cell><Cell><Data ss:Type="Number">335</Data></Cell><Cell><Data ss:Type="Number">377</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">180</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">940</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">955</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">210</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">970</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">220</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">980</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">232</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">992</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">240</Data></Cell><Cell><Data ss:Type="Number">760</Data></Cell><Cell><Data ss:Type="Number">1000</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">10</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">124</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">12</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">126</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">14</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">128</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">15</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">129</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">16</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">130</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">Upcoming</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">18</Data></Cell><Cell><Data ss:Type="Number">114</Data></Cell><Cell><Data ss:Type="Number">132</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 01</Data></Cell><Cell><Data ss:Type="Number">48</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">433</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">56</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">441</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">68</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">453</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">76</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">461</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">80</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">465</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">84</Data></Cell><Cell><Data ss:Type="Number">385</Data></Cell><Cell><Data ss:Type="Number">469</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 01</Data></Cell><Cell><Data ss:Type="Number">55</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">250</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">64</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">259</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">72</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">267</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">80</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">275</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 05</Data></Cell><Cell><Data ss:Type="Number">88</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">283</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">95</Data></Cell><Cell><Data ss:Type="Number">195</Data></Cell><Cell><Data ss:Type="Number">290</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Nov 29</Data></Cell><Cell><Data ss:Type="Number">4</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">264</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 01</Data></Cell><Cell><Data ss:Type="Number">-2</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">258</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 03</Data></Cell><Cell><Data ss:Type="Number">-6</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">254</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 04</Data></Cell><Cell><Data ss:Type="Number">-10</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">250</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 06</Data></Cell><Cell><Data ss:Type="Number">-12</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">248</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">Closed</Data></Cell><Cell><Data ss:Type="String">Dec 07</Data></Cell><Cell><Data ss:Type="Number">-14</Data></Cell><Cell><Data ss:Type="Number">260</Data></Cell><Cell><Data ss:Type="Number">246</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 25</Data></Cell><Cell><Data ss:Type="Number">95</Data></Cell><Cell><Data ss:Type="Number">450</Data></Cell><Cell><Data ss:Type="Number">545</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 27</Data></Cell><Cell><Data ss:Type="Number">115</Data></Cell><Cell><Data ss:Type="Number">450</Data></Cell><Cell><Data ss:Type="Number">565</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 29</Data></Cell><Cell><Data ss:Type="Number">128</Data></Cell><Cell><Data ss:Type="Number">450</Data></Cell><Cell><Data ss:Type="Number">578</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Dec 01</Data></Cell><Cell><Data ss:Type="Number">136</Data></Cell><Cell><Data ss:Type="Number">450</Data></Cell><Cell><Data ss:Type="Number">586</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Dec 02</Data></Cell><Cell><Data ss:Type="Number">145</Data></Cell><Cell><Data ss:Type="Number">450</Data></Cell><Cell><Data ss:Type="Number">595</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 20</Data></Cell><Cell><Data ss:Type="Number">88</Data></Cell><Cell><Data ss:Type="Number">620</Data></Cell><Cell><Data ss:Type="Number">708</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 22</Data></Cell><Cell><Data ss:Type="Number">104</Data></Cell><Cell><Data ss:Type="Number">620</Data></Cell><Cell><Data ss:Type="Number">724</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 24</Data></Cell><Cell><Data ss:Type="Number">118</Data></Cell><Cell><Data ss:Type="Number">620</Data></Cell><Cell><Data ss:Type="Number">738</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 26</Data></Cell><Cell><Data ss:Type="Number">124</Data></Cell><Cell><Data ss:Type="Number">620</Data></Cell><Cell><Data ss:Type="Number">744</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 27</Data></Cell><Cell><Data ss:Type="Number">130</Data></Cell><Cell><Data ss:Type="Number">620</Data></Cell><Cell><Data ss:Type="Number">750</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 16</Data></Cell><Cell><Data ss:Type="Number">85</Data></Cell><Cell><Data ss:Type="Number">340</Data></Cell><Cell><Data ss:Type="Number">425</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 18</Data></Cell><Cell><Data ss:Type="Number">102</Data></Cell><Cell><Data ss:Type="Number">340</Data></Cell><Cell><Data ss:Type="Number">442</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 20</Data></Cell><Cell><Data ss:Type="Number">112</Data></Cell><Cell><Data ss:Type="Number">340</Data></Cell><Cell><Data ss:Type="Number">452</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 22</Data></Cell><Cell><Data ss:Type="Number">122</Data></Cell><Cell><Data ss:Type="Number">340</Data></Cell><Cell><Data ss:Type="Number">462</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 23</Data></Cell><Cell><Data ss:Type="Number">128</Data></Cell><Cell><Data ss:Type="Number">340</Data></Cell><Cell><Data ss:Type="Number">468</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 12</Data></Cell><Cell><Data ss:Type="Number">5</Data></Cell><Cell><Data ss:Type="Number">290</Data></Cell><Cell><Data ss:Type="Number">295</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 14</Data></Cell><Cell><Data ss:Type="Number">-2</Data></Cell><Cell><Data ss:Type="Number">290</Data></Cell><Cell><Data ss:Type="Number">288</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 16</Data></Cell><Cell><Data ss:Type="Number">-6</Data></Cell><Cell><Data ss:Type="Number">290</Data></Cell><Cell><Data ss:Type="Number">284</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 18</Data></Cell><Cell><Data ss:Type="Number">-12</Data></Cell><Cell><Data ss:Type="Number">290</Data></Cell><Cell><Data ss:Type="Number">278</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 19</Data></Cell><Cell><Data ss:Type="Number">48</Data></Cell><Cell><Data ss:Type="Number">135</Data></Cell><Cell><Data ss:Type="Number">183</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 21</Data></Cell><Cell><Data ss:Type="Number">62</Data></Cell><Cell><Data ss:Type="Number">135</Data></Cell><Cell><Data ss:Type="Number">197</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 23</Data></Cell><Cell><Data ss:Type="Number">74</Data></Cell><Cell><Data ss:Type="Number">135</Data></Cell><Cell><Data ss:Type="Number">209</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">Listed</Data></Cell><Cell><Data ss:Type="String">Nov 25</Data></Cell><Cell><Data ss:Type="Number">82</Data></Cell><Cell><Data ss:Type="Number">135</Data></Cell><Cell><Data ss:Type="Number">217</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+
+  <Worksheet ss:Name="Financials">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">companyId</Data></Cell>
+        <Cell><Data ss:Type="String">companyName</Data></Cell>
+        <Cell><Data ss:Type="String">year</Data></Cell>
+        <Cell><Data ss:Type="String">revenueCr</Data></Cell>
+        <Cell><Data ss:Type="String">patCr</Data></Cell>
+        <Cell><Data ss:Type="String">epsRs</Data></Cell>
+      </Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">1120.4</Data></Cell><Cell><Data ss:Type="Number">68.2</Data></Cell><Cell><Data ss:Type="Number">8.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">1685.0</Data></Cell><Cell><Data ss:Type="Number">142.8</Data></Cell><Cell><Data ss:Type="Number">16.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">aethervolt-mobility</Data></Cell><Cell><Data ss:Type="String">AetherVolt Mobility Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">2340.6</Data></Cell><Cell><Data ss:Type="Number">248.5</Data></Cell><Cell><Data ss:Type="Number">27.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">790.2</Data></Cell><Cell><Data ss:Type="Number">96.4</Data></Cell><Cell><Data ss:Type="Number">12.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">1015.8</Data></Cell><Cell><Data ss:Type="Number">148.0</Data></Cell><Cell><Data ss:Type="Number">18.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">pranabio-therapeutics</Data></Cell><Cell><Data ss:Type="String">PranaBio Therapeutics Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1295.4</Data></Cell><Cell><Data ss:Type="Number">214.2</Data></Cell><Cell><Data ss:Type="Number">25.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">84.5</Data></Cell><Cell><Data ss:Type="Number">8.9</Data></Cell><Cell><Data ss:Type="Number">4.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">118.0</Data></Cell><Cell><Data ss:Type="Number">14.5</Data></Cell><Cell><Data ss:Type="Number">7.7</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kaveri-precision</Data></Cell><Cell><Data ss:Type="String">Kaveri Precision Castings Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">162.4</Data></Cell><Cell><Data ss:Type="Number">23.1</Data></Cell><Cell><Data ss:Type="Number">11.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">390.0</Data></Cell><Cell><Data ss:Type="Number">12.4</Data></Cell><Cell><Data ss:Type="Number">1.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">512.5</Data></Cell><Cell><Data ss:Type="Number">31.0</Data></Cell><Cell><Data ss:Type="Number">4.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">nimbuzz-cloudgrid</Data></Cell><Cell><Data ss:Type="String">Nimbuzz CloudGrid Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">645.2</Data></Cell><Cell><Data ss:Type="Number">51.8</Data></Cell><Cell><Data ss:Type="Number">6.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">1840.0</Data></Cell><Cell><Data ss:Type="Number">148.0</Data></Cell><Cell><Data ss:Type="Number">16.2</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">2690.5</Data></Cell><Cell><Data ss:Type="Number">268.4</Data></Cell><Cell><Data ss:Type="Number">27.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">suryagrid-renewables</Data></Cell><Cell><Data ss:Type="String">SuryaGrid Renewables Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">3580.2</Data></Cell><Cell><Data ss:Type="Number">412.6</Data></Cell><Cell><Data ss:Type="Number">39.5</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">940.5</Data></Cell><Cell><Data ss:Type="Number">82.0</Data></Cell><Cell><Data ss:Type="Number">7.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">1320.0</Data></Cell><Cell><Data ss:Type="Number">138.5</Data></Cell><Cell><Data ss:Type="Number">12.6</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">vedapay-financial</Data></Cell><Cell><Data ss:Type="String">VedaPay Financial Services Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1795.4</Data></Cell><Cell><Data ss:Type="Number">205.0</Data></Cell><Cell><Data ss:Type="Number">17.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">610.0</Data></Cell><Cell><Data ss:Type="Number">62.5</Data></Cell><Cell><Data ss:Type="Number">9.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">985.0</Data></Cell><Cell><Data ss:Type="Number">134.0</Data></Cell><Cell><Data ss:Type="Number">19.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">indusfab-semiconductors</Data></Cell><Cell><Data ss:Type="String">IndusFab Semiconductors Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1540.0</Data></Cell><Cell><Data ss:Type="Number">242.0</Data></Cell><Cell><Data ss:Type="Number">32.6</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">72.4</Data></Cell><Cell><Data ss:Type="Number">6.2</Data></Cell><Cell><Data ss:Type="Number">4.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">96.8</Data></Cell><Cell><Data ss:Type="Number">10.1</Data></Cell><Cell><Data ss:Type="Number">6.5</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">narmada-agrotech</Data></Cell><Cell><Data ss:Type="String">Narmada AgroTech Systems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">128.5</Data></Cell><Cell><Data ss:Type="Number">15.2</Data></Cell><Cell><Data ss:Type="Number">9.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">720.0</Data></Cell><Cell><Data ss:Type="Number">64.2</Data></Cell><Cell><Data ss:Type="Number">9.2</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">945.0</Data></Cell><Cell><Data ss:Type="Number">108.5</Data></Cell><Cell><Data ss:Type="Number">14.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">zenthos-logistics</Data></Cell><Cell><Data ss:Type="String">Zenthos Logistics &amp; ColdChain Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1210.0</Data></Cell><Cell><Data ss:Type="Number">158.0</Data></Cell><Cell><Data ss:Type="Number">20.6</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">64.2</Data></Cell><Cell><Data ss:Type="Number">7.4</Data></Cell><Cell><Data ss:Type="Number">5.2</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">98.5</Data></Cell><Cell><Data ss:Type="Number">13.4</Data></Cell><Cell><Data ss:Type="Number">9.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">trident-robotics</Data></Cell><Cell><Data ss:Type="String">Trident Robotics &amp; Automation Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">146.0</Data></Cell><Cell><Data ss:Type="Number">22.8</Data></Cell><Cell><Data ss:Type="Number">14.6</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">410.0</Data></Cell><Cell><Data ss:Type="Number">11.2</Data></Cell><Cell><Data ss:Type="Number">2.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">452.0</Data></Cell><Cell><Data ss:Type="Number">14.5</Data></Cell><Cell><Data ss:Type="Number">3.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">urbannest-homeware</Data></Cell><Cell><Data ss:Type="String">UrbanNest Homeware Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">486.0</Data></Cell><Cell><Data ss:Type="Number">18.9</Data></Cell><Cell><Data ss:Type="Number">3.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">510.0</Data></Cell><Cell><Data ss:Type="Number">74.0</Data></Cell><Cell><Data ss:Type="Number">9.1</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">740.0</Data></Cell><Cell><Data ss:Type="Number">132.0</Data></Cell><Cell><Data ss:Type="Number">15.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">banyantree-fintech</Data></Cell><Cell><Data ss:Type="String">BanyanTree FinTech Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1020.0</Data></Cell><Cell><Data ss:Type="Number">210.5</Data></Cell><Cell><Data ss:Type="Number">23.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">620.0</Data></Cell><Cell><Data ss:Type="Number">78.5</Data></Cell><Cell><Data ss:Type="Number">13.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">810.0</Data></Cell><Cell><Data ss:Type="Number">116.0</Data></Cell><Cell><Data ss:Type="Number">19.6</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">kinetix-meddevices</Data></Cell><Cell><Data ss:Type="String">Kinetix MedDevices Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1045.0</Data></Cell><Cell><Data ss:Type="Number">162.4</Data></Cell><Cell><Data ss:Type="Number">26.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">490.0</Data></Cell><Cell><Data ss:Type="Number">46.0</Data></Cell><Cell><Data ss:Type="Number">6.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">880.0</Data></Cell><Cell><Data ss:Type="Number">108.4</Data></Cell><Cell><Data ss:Type="Number">13.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">sahyadri-hydrogen</Data></Cell><Cell><Data ss:Type="String">Sahyadri Green Hydrogen Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">1410.0</Data></Cell><Cell><Data ss:Type="Number">198.0</Data></Cell><Cell><Data ss:Type="Number">22.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">640.0</Data></Cell><Cell><Data ss:Type="Number">38.0</Data></Cell><Cell><Data ss:Type="Number">8.2</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">685.0</Data></Cell><Cell><Data ss:Type="Number">39.4</Data></Cell><Cell><Data ss:Type="Number">8.4</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">velox-freight</Data></Cell><Cell><Data ss:Type="String">Velox Freight Express Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">710.0</Data></Cell><Cell><Data ss:Type="Number">36.8</Data></Cell><Cell><Data ss:Type="Number">7.9</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY24</Data></Cell><Cell><Data ss:Type="Number">46.0</Data></Cell><Cell><Data ss:Type="Number">6.4</Data></Cell><Cell><Data ss:Type="Number">5.5</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY25</Data></Cell><Cell><Data ss:Type="Number">74.0</Data></Cell><Cell><Data ss:Type="Number">11.8</Data></Cell><Cell><Data ss:Type="Number">9.8</Data></Cell></Row>
+      <Row><Cell><Data ss:Type="String">tactile-microsystems</Data></Cell><Cell><Data ss:Type="String">Tactile MicroSystems Ltd.</Data></Cell><Cell><Data ss:Type="String">FY26</Data></Cell><Cell><Data ss:Type="Number">112.5</Data></Cell><Cell><Data ss:Type="Number">20.2</Data></Cell><Cell><Data ss:Type="Number">15.4</Data></Cell></Row>
+    </Table>
+  </Worksheet>
+</Workbook>

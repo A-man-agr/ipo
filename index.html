@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPO Pulse — IPO Dashboard, GMP &amp; Listing Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar-strip">
+    <div class="topbar-inner">
+      <div class="ticker-row" id="ticker-row"></div>
+      <span class="demo-note"><span class="dot"></span> Sample IPO Data (Demo)</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="header-main">
+      <a href="#/" class="logo">
+        <span class="logo-box">IP</span>
+        <span>
+          <strong>IPO Pulse</strong>
+          <small>Mainboard &amp; SME Tracker</small>
+        </span>
+      </a>
+
+      <div class="search-wrap" id="search-wrap">
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="global-search" placeholder="Search company or sector... (press /)" autocomplete="off" />
+        </div>
+        <div class="search-menu" id="search-menu"></div>
+      </div>
+
+      <div class="header-btns">
+        <a href="#/screener" class="btn-ghost">Filter IPOs</a>
+        <button type="button" class="btn-ghost" id="theme-btn">Dark</button>
+      </div>
+    </div>
+
+    <nav class="nav-wrap">
+      <div class="nav-tabs" id="nav-tabs"></div>
+    </nav>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span><strong>IPO Pulse</strong> &mdash; IPO Dashboard &amp; Listing Tracker</span>
+      <span>Note: All company names, dates, GMPs, subscription figures, and listing prices are dummy data.</span>
+    </div>
+  </footer>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
